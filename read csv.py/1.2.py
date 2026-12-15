@@ -1,0 +1,6 @@
+import numpy as np
+import pandas as pd
+df = pd.read_csv("employees.csv")
+print(df.head())
+print(df.shape)
+print(df.columns.tolist())
